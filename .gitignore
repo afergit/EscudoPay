@@ -1,0 +1,43 @@
+# Entorno y Secretos (CRÍTICO: nunca subir claves privadas ni variables de entorno)
+.env
+.env.local
+.env.*.local
+*.secret
+*.pem
+*.key
+
+# Rust / Soroban (archivos de compilación pesados)
+contracts/**/target/
+Cargo.lock
+target/
+*.wasm
+
+# Node.js / Next.js (dependencias y builds)
+node_modules/
+.next/
+out/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python / FastAPI (entornos virtuales y cache)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Sistemas operativos y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
