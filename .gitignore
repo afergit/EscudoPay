@@ -41,3 +41,8 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Archivos locales generados por Next.js, TypeScript y Vercel
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
