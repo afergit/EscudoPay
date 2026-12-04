@@ -111,7 +111,12 @@ Puedes usar el nuevo ID en `NEXT_PUBLIC_ESCROW_CONTRACT_ID` para probar esa inst
 
 ## Equipo
 
-**Equipo EscudoPay**, Buildathon Stellar Codember Perú 2026. Queda pendiente añadir los nombres y roles confirmados de los integrantes antes del envío.
+**Equipo EscudoPay**, Buildathon Stellar Codember Perú 2026.
+
+| Integrante | Responsabilidad | Rol en la demo |
+| --- | --- | --- |
+| **Alexander Colque** | Contrato Soroban y pruebas en Testnet. Explica los permisos de custodia, el vencimiento y las transacciones del contrato. | Comprador. Conecta Freighter, crea y fondea una orden nueva y autoriza la liberación. |
+| **Diesel Aponte** | Aplicación web, integración con Freighter y verificación del flujo en el navegador. | Vendedor. Comparte su dirección pública de Testnet, consulta la orden y verifica la liberación en Stellar Expert. |
 
 ## Uso de IA y código previo
 
